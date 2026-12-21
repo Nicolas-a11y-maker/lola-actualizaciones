@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apk": "Lola.apk",
-  "sha256": "0d8a623e44cb606a5517e50abebb5a967d1c6a52feddf8e6d0c7e318d46a9578",
-  "notas": "Ahora Lola se actualiza desde la app."
+  "sha256": "80596dd0427ebfae4d303a93b183af9081909ebf36600ef15c0dc162bfd4d147",
+  "notas": "Prueba del botón Actualizar. En Mi cuenta ahora dice que Lola revisa versiones nuevas al abrir."
 }
