@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apk": "Lola.apk",
-  "sha256": "80596dd0427ebfae4d303a93b183af9081909ebf36600ef15c0dc162bfd4d147",
-  "notas": "Prueba del botón Actualizar. En Mi cuenta ahora dice que Lola revisa versiones nuevas al abrir."
+  "sha256": "52a0da6f80670fab7c28ed29970d3bc8c914e55a4eb7222a28f98abc82cc6dd8",
+  "notas": "Arreglos: la barra de arriba ya no tapa nada y el gráfico del año. Nuevo: montos rápidos, un solo botón Guardar y más detalles de diseño."
 }
