@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
+  "versionCode": 18,
+  "versionName": "2.7",
   "apk": "Lola.apk",
-  "sha256": "3ce9d81c90bfcb3e746078c6acc970f94f6d07bb9db2a9282e8cd0ec6732db50",
-  "notas": "Nuevo: el widget muestra más al estirarlo, copias automáticas en una carpeta, resumen al cerrar el mes y del año, y modo Fluido (en Mi cuenta)."
+  "sha256": "db3c86145f7bf9e1e4869c9bbd010419742164cee0b2dd09e0cc34263d229be8",
+  "notas": "Arreglado: cifras cruzadas en los límites, montos viejos en Estadísticas y widget, parpadeo del saldo y chip Repetir. Nuevo: Borrar todos los gastos (en Mi sueldo)."
 }
