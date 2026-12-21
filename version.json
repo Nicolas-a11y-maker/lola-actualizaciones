@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apk": "Lola.apk",
-  "sha256": "52a0da6f80670fab7c28ed29970d3bc8c914e55a4eb7222a28f98abc82cc6dd8",
-  "notas": "Arreglos: la barra de arriba ya no tapa nada y el gráfico del año. Nuevo: montos rápidos, un solo botón Guardar y más detalles de diseño."
+  "sha256": "73773581217440256fb3477a14d90e5f25356886e51c4f4feac87e06e1d5f9cc",
+  "notas": "Arreglos: Deshacer, el check del color, la marca de Hoy en Estadísticas, el teclado al anotar y Lola abre con tu color."
 }
