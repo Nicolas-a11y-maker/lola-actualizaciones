@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "apk": "Lola.apk",
-  "sha256": "797b9d596e78e675063e8837667d26696e239bf89a70a95a13d2e49f3a42a68c",
-  "notas": "Arreglado: letras sueltas y números cruzados al escribir montos. Ventanita con teclado propio y botón + Extra en el widget. Gastos que te devuelven, etiquetas, sugerencia de categoría y estadísticas nuevas."
+  "sha256": "34095c0d0d87d1ca9331b2c77c5e478e904265ffaee0db4b2e7202486bebe8de",
+  "notas": "Nuevo en Mi sueldo: apartados (Emergencia, Viaje…), simulador ¿Me alcanza? y recordatorio un día antes del pago."
 }
