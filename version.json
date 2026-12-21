@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "apk": "Lola.apk",
-  "sha256": "b024d4e51b3527fbec92b1c5d22816c3c96af92513e11892b228b3bde4d1d9d2",
-  "notas": "Arreglado: el widget grande ya carga en la pantalla de inicio."
+  "sha256": "8e3bebb536cb95b20f2adcc5a22d96f66461e53df9dd8c9edd56e56382926e5d",
+  "notas": "La ventanita para anotar ahora sale en el centro y sin pedir huella. Tocar el widget abre la ventanita, no la app."
 }
