@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "apk": "Lola.apk",
-  "sha256": "29a9309d5a238493555219c18c18b048a7302a6fd7d61e87db164ca1057630f5",
-  "notas": "Nuevo: Lola tiene carita y te muestra cómo vas. Botón «Anotar en Lola» para el panel de tu teléfono y atajo al mantener presionado el ícono."
+  "sha256": "b024d4e51b3527fbec92b1c5d22816c3c96af92513e11892b228b3bde4d1d9d2",
+  "notas": "Arreglado: el widget grande ya carga en la pantalla de inicio."
 }
