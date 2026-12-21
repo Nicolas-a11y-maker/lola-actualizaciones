@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
+  "versionCode": 17,
+  "versionName": "2.6",
   "apk": "Lola.apk",
-  "sha256": "34095c0d0d87d1ca9331b2c77c5e478e904265ffaee0db4b2e7202486bebe8de",
-  "notas": "Nuevo en Mi sueldo: apartados (Emergencia, Viaje…), simulador ¿Me alcanza? y recordatorio un día antes del pago."
+  "sha256": "3ce9d81c90bfcb3e746078c6acc970f94f6d07bb9db2a9282e8cd0ec6732db50",
+  "notas": "Nuevo: el widget muestra más al estirarlo, copias automáticas en una carpeta, resumen al cerrar el mes y del año, y modo Fluido (en Mi cuenta)."
 }
