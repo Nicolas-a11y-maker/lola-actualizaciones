@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apk": "Lola.apk",
-  "sha256": "73773581217440256fb3477a14d90e5f25356886e51c4f4feac87e06e1d5f9cc",
-  "notas": "Arreglos: Deshacer, el check del color, la marca de Hoy en Estadísticas, el teclado al anotar y Lola abre con tu color."
+  "sha256": "b196a1e6269b14bf54d0a8535f6f960048f479697ac00ace250ef1ec94398180",
+  "notas": "Arreglos: sueldos gigantes, letras raras al escribir el monto, la rayita al abrir y la validación de gastos fijos. Avisos más claros."
 }
