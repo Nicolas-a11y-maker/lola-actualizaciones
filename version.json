@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apk": "Lola.apk",
-  "sha256": "b196a1e6269b14bf54d0a8535f6f960048f479697ac00ace250ef1ec94398180",
-  "notas": "Arreglos: sueldos gigantes, letras raras al escribir el monto, la rayita al abrir y la validación de gastos fijos. Avisos más claros."
+  "sha256": "29a9309d5a238493555219c18c18b048a7302a6fd7d61e87db164ca1057630f5",
+  "notas": "Nuevo: Lola tiene carita y te muestra cómo vas. Botón «Anotar en Lola» para el panel de tu teléfono y atajo al mantener presionado el ícono."
 }
