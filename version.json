@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
+  "versionCode": 22,
+  "versionName": "3.1",
   "apk": "Lola.apk",
-  "sha256": "c7a5e46c34b36311de060e33e1b5e83315d3d12fb2fd4ac5c76656291221623c",
-  "notas": "Arreglado: Fluido y Movimiento se aplican al instante; campos de dinero más estables; confirma montos enormes; sin destellos al abrir el teclado."
+  "sha256": "e847643cf2b2be9dbc4583c0fac20605fab9f4fef0e1d87171864e682e55d047",
+  "notas": "Nuevo: Mi cuenta → Personalizar. Colores propios con contraste automático, 3 letras, tamaño del saldo, densidad, ajustes del vidrio y la ola, y temas que puedes guardar y compartir."
 }
