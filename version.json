@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "3.2",
+  "versionCode": 24,
+  "versionName": "3.3",
   "apk": "Lola.apk",
-  "sha256": "d50cab3feb61c105af7e85480484eb232967056978ff216d43747ede5e3d0894",
-  "notas": "Nuevo en Personalizar: ordena y elige los bloques de Inicio (nuevos: Tu semana y Apartados) y arma tu barra inferior con hasta 4 pestañas, con nombres o solo íconos."
+  "sha256": "2f86b837423fa9bb6e7c042c1ec225ada7bed4a287e52cd011793e11795022f4",
+  "notas": "Nuevo: categorías e íconos a tu gusto y widget configurable (en Personalizar). Arreglos: recuperar una copia grande ya no congela la app, y no se pierde un gasto anotado desde el panel mientras Lola está abierta."
 }
