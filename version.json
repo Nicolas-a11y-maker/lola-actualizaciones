@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
+  "versionCode": 19,
+  "versionName": "2.8",
   "apk": "Lola.apk",
-  "sha256": "db3c86145f7bf9e1e4869c9bbd010419742164cee0b2dd09e0cc34263d229be8",
-  "notas": "Arreglado: cifras cruzadas en los límites, montos viejos en Estadísticas y widget, parpadeo del saldo y chip Repetir. Nuevo: Borrar todos los gastos (en Mi sueldo)."
+  "sha256": "7a47568a203ecb8e26040e9cf4b4f3ecd5f6d9b36ed118bbbf910161a98f34b7",
+  "notas": "Nuevo modo Movimiento (apagado; actívalo en Mi cuenta): el fondo se mueve al deslizar, burbujas al anotar, el líquido del saldo se inclina con el teléfono y las categorías que usas se iluminan."
 }
