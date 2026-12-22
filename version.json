@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "3.3",
+  "versionCode": 25,
+  "versionName": "3.4",
   "apk": "Lola.apk",
-  "sha256": "2f86b837423fa9bb6e7c042c1ec225ada7bed4a287e52cd011793e11795022f4",
-  "notas": "Nuevo: categorías e íconos a tu gusto y widget configurable (en Personalizar). Arreglos: recuperar una copia grande ya no congela la app, y no se pierde un gasto anotado desde el panel mientras Lola está abierta."
+  "sha256": "9be2afc1e2662aaaa59bee74eef6a22f220da01c00b0fa575eeed5e399afc7f5",
+  "notas": "¿Me alcanza? ahora está en Inicio, debajo de Anotar un gasto, con valores rápidos. Nuevo: 12 estilos para la tarjeta del saldo en Personalizar (6 clásicos y 6 de Modo futuro)."
 }
