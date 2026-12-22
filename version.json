@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
+  "versionCode": 20,
+  "versionName": "2.9",
   "apk": "Lola.apk",
-  "sha256": "7a47568a203ecb8e26040e9cf4b4f3ecd5f6d9b36ed118bbbf910161a98f34b7",
-  "notas": "Nuevo modo Movimiento (apagado; actívalo en Mi cuenta): el fondo se mueve al deslizar, burbujas al anotar, el líquido del saldo se inclina con el teléfono y las categorías que usas se iluminan."
+  "sha256": "01b8d5c27bde5871c79ecdee8f3c1a807e188b420b0bb96284dd00936e02b263",
+  "notas": "Arreglado: Lola se quedaba pegada en la bienvenida (y fallaban widgets y el botón del panel) con el modo Movimiento activado. Más arreglos de bugs."
 }
