@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
+  "versionCode": 21,
+  "versionName": "3.0",
   "apk": "Lola.apk",
-  "sha256": "01b8d5c27bde5871c79ecdee8f3c1a807e188b420b0bb96284dd00936e02b263",
-  "notas": "Arreglado: Lola se quedaba pegada en la bienvenida (y fallaban widgets y el botón del panel) con el modo Movimiento activado. Más arreglos de bugs."
+  "sha256": "c7a5e46c34b36311de060e33e1b5e83315d3d12fb2fd4ac5c76656291221623c",
+  "notas": "Arreglado: Fluido y Movimiento se aplican al instante; campos de dinero más estables; confirma montos enormes; sin destellos al abrir el teclado."
 }
