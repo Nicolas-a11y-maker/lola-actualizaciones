@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "3.1",
+  "versionCode": 23,
+  "versionName": "3.2",
   "apk": "Lola.apk",
-  "sha256": "e847643cf2b2be9dbc4583c0fac20605fab9f4fef0e1d87171864e682e55d047",
-  "notas": "Nuevo: Mi cuenta → Personalizar. Colores propios con contraste automático, 3 letras, tamaño del saldo, densidad, ajustes del vidrio y la ola, y temas que puedes guardar y compartir."
+  "sha256": "d50cab3feb61c105af7e85480484eb232967056978ff216d43747ede5e3d0894",
+  "notas": "Nuevo en Personalizar: ordena y elige los bloques de Inicio (nuevos: Tu semana y Apartados) y arma tu barra inferior con hasta 4 pestañas, con nombres o solo íconos."
 }
