@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "3.4",
+  "versionCode": 26,
+  "versionName": "3.5",
   "apk": "Lola.apk",
-  "sha256": "9be2afc1e2662aaaa59bee74eef6a22f220da01c00b0fa575eeed5e399afc7f5",
-  "notas": "¿Me alcanza? ahora está en Inicio, debajo de Anotar un gasto, con valores rápidos. Nuevo: 12 estilos para la tarjeta del saldo en Personalizar (6 clásicos y 6 de Modo futuro)."
+  "sha256": "32a4983c5ba7fda341f03a32065582dd1f337474f7c20c9429528c8adb53a110",
+  "notas": "Arreglos de la evaluación experta: editar un monto ya no mezcla el número viejo con el nuevo; Sueldo y Mi cuenta se guardan solos al salir; racha correcta; tocar un gasto en Inicio lo abre para editar y puedes ponerle nota; ocultar montos también en Sueldo; app fija en vertical; botón de Personalizar en Inicio; bienvenida más corta y más detalles."
 }
