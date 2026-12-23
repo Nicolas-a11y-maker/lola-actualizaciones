@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "3.5",
+  "versionCode": 27,
+  "versionName": "3.6",
   "apk": "Lola.apk",
-  "sha256": "32a4983c5ba7fda341f03a32065582dd1f337474f7c20c9429528c8adb53a110",
-  "notas": "Arreglos de la evaluación experta: editar un monto ya no mezcla el número viejo con el nuevo; Sueldo y Mi cuenta se guardan solos al salir; racha correcta; tocar un gasto en Inicio lo abre para editar y puedes ponerle nota; ocultar montos también en Sueldo; app fija en vertical; botón de Personalizar en Inicio; bienvenida más corta y más detalles."
+  "sha256": "a4b4a7b62bc8c1739f20daaad19629fc5a4cdeb301aaa38d09c1a23acd54a43a",
+  "notas": "Arreglos de la auditoría completa: Estadísticas y Este mes ya no quedan en $0 al empezar un período nuevo; Sueldo y Mi cuenta se guardan aunque cierres la app; el ingreso extra se ve y se corrige en Movimientos; borrar un gasto se puede deshacer; avisos visibles en todas las pantallas; números iguales en todas partes y muchos detalles más."
 }
