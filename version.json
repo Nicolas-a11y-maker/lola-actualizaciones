@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "3.7",
+  "versionCode": 29,
+  "versionName": "3.8",
   "apk": "Lola.apk",
-  "sha256": "afb07b0baebddae3aaf2e531e8eae55177e6cb0d1eefe15e6866e9aff711babb",
-  "notas": "Lola 3.7: calendario de pagos con aviso un día antes, metas con fecha, gastos hormiga, foto del recibo y animaciones nuevas (se pueden apagar en Personalizar)."
+  "sha256": "2f3921414051c14e390f3e9762ea9f812b7b039cc15c6d32181bfecf7903401d",
+  "notas": "Lola 3.8: nueva entrada con una gota que se vuelve tu tarjeta, candado animado cuando usas huella o PIN (si fallas ya no se cierra: puedes reintentar), y arreglo del calendario en OLED."
 }
