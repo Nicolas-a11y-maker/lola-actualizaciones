@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "3.6",
+  "versionCode": 28,
+  "versionName": "3.7",
   "apk": "Lola.apk",
-  "sha256": "a4b4a7b62bc8c1739f20daaad19629fc5a4cdeb301aaa38d09c1a23acd54a43a",
-  "notas": "Arreglos de la auditoría completa: Estadísticas y Este mes ya no quedan en $0 al empezar un período nuevo; Sueldo y Mi cuenta se guardan aunque cierres la app; el ingreso extra se ve y se corrige en Movimientos; borrar un gasto se puede deshacer; avisos visibles en todas las pantallas; números iguales en todas partes y muchos detalles más."
+  "sha256": "afb07b0baebddae3aaf2e531e8eae55177e6cb0d1eefe15e6866e9aff711babb",
+  "notas": "Lola 3.7: calendario de pagos con aviso un día antes, metas con fecha, gastos hormiga, foto del recibo y animaciones nuevas (se pueden apagar en Personalizar)."
 }
